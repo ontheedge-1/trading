@@ -1,9 +1,9 @@
 {
   "schema_version": "kpi90_weekly_v1",
-  "generated_at": "2026-12-24T10:27:23.431Z",
+  "generated_at": "2026-12-25T10:39:15.098Z",
   "source": "kpi_snapshots_daily.json (90d only)",
   "min_date": "2025-10-01",
-  "max_date": "2026-12-16",
+  "max_date": "2026-12-23",
   "points": [
     {
       "date": "2025-10-01",
@@ -1131,6 +1131,22 @@
         "profit_factor_R": 0,
         "recovery_factor_R": 0,
         "winrate": 0
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "final_score": -20,
+      "expectancy_R": -0.07,
+      "profit_factor_R": 0.88,
+      "recovery_factor_R": -0.24,
+      "winrate": 0.26,
+      "tier": "WEAK",
+      "delta_vs_prev": {
+        "final_score": 0,
+        "expectancy_R": -0.03,
+        "profit_factor_R": -0.04,
+        "recovery_factor_R": -0.08,
+        "winrate": -0.04
       }
     }
   ]
